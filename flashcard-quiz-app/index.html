@@ -1,0 +1,143 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="An interactive flashcard quiz app for effective studying and learning.">
+    <title>Flashcard Quiz App</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Header -->
+    <header class="header">
+        <div class="logo">📚 FlashLearn</div>
+        <p>Your smart companion for better learning.</p>
+    </header>
+
+    <main class="container">
+
+        <!-- Dashboard -->
+        <section class="dashboard">
+            <div class="stat-box">
+                <h2 id="totalCards">0</h2>
+                <p>Total Flashcards</p>
+            </div>
+
+            <div class="stat-box">
+                <h2 id="currentCard">0</h2>
+                <p>Current Card</p>
+            </div>
+        </section>
+
+        <!-- Progress -->
+        <div class="progress-info">
+            <span>Study Progress</span>
+            <span id="progressText">0%</span>
+        </div>
+
+        <div class="progress-container">
+            <div id="progressBar"></div>
+        </div>
+
+        <!-- Flashcard -->
+        <section class="flashcard">
+            <div class="card-top">
+                <span id="cardLabel">QUESTION</span>
+                <span>🧠 Study Mode</span>
+            </div>
+
+            <div class="card-content">
+                <h2 id="cardContent">
+                    Welcome to FlashLearn!
+                </h2>
+            </div>
+
+            <button id="showAnswerBtn" class="primary-btn">
+                Show Answer
+            </button>
+        </section>
+
+        <!-- Navigation -->
+        <div class="navigation">
+            <button id="prevBtn" class="secondary-btn">
+                ← Previous
+            </button>
+
+            <button id="nextBtn" class="secondary-btn">
+                Next →
+            </button>
+        </div>
+
+        <!-- Management -->
+        <section class="management">
+            <h2>Manage Flashcards</h2>
+
+            <div class="action-buttons">
+                <button id="addBtn" class="add-btn">
+                    + Add Card
+                </button>
+
+                <button id="editBtn" class="edit-btn">
+                    ✏ Edit Card
+                </button>
+
+                <button id="deleteBtn" class="delete-btn">
+                    🗑 Delete Card
+                </button>
+            </div>
+        </section>
+
+        <!-- Add/Edit Form -->
+        <section class="form-section" id="formSection" hidden>
+            <h2 id="formTitle">Add New Flashcard</h2>
+
+            <label for="questionInput">Question</label>
+            <input
+                type="text"
+                id="questionInput"
+                placeholder="Enter your question..."
+            >
+
+            <label for="answerInput">Answer</label>
+            <textarea
+                id="answerInput"
+                placeholder="Enter your answer..."
+            ></textarea>
+
+            <div class="form-actions">
+                <button id="saveBtn" class="add-btn">
+                    Save Flashcard
+                </button>
+
+                <button id="cancelBtn" class="secondary-btn">
+                    Cancel
+                </button>
+            </div>
+        </section>
+
+        <!-- Search and Flashcard List -->
+        <section class="list-section">
+            <h2>My Flashcards</h2>
+
+            <input
+                type="search"
+                id="searchInput"
+                placeholder="🔍 Search flashcards..."
+            >
+
+            <div id="cardList"></div>
+        </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer>
+        <p>Made with ❤️ using HTML, CSS and JavaScript</p>
+        <p>FlashLearn © 2026</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
